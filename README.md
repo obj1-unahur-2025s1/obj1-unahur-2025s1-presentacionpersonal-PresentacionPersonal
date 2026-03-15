@@ -4,8 +4,8 @@
 ## Presentación Personal
 
 ### Datos Personales
-- Mi nombre es:
-- Vivo en
+- Mi nombre es: Maria Cecilia Kay
+- Vivo en Ciudad Jardín
 
 
 ### Otra Información
